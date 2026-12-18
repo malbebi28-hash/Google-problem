@@ -1,0 +1,6 @@
+{
+  "name": "RealPrompt AI",
+  "description": "Copy real human AI photo prompts for Gemini & ChatGPT. Free & ₹1 VIP prompts, plus custom YouTube thumbnails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
